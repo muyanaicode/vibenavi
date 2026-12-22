@@ -52,3 +52,7 @@ node scripts/check-links.mjs
 - 极坐标排布：一级分类在竖栏、二级类目在半径 `(栏宽+R1)/2`、三级站点在 `(R1+R2)/2` 的环带上按扇形展开
 - 全屏视图用 `clip-path: circle()` 从点击位置展开
 - 无追踪、无第三方脚本、无 Cookie
+
+## License
+
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE). Versions published before this change remain available under the MIT License.
